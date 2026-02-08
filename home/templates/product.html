@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% load humanize %}
+{% block title %}Trang chu{% endblock %}
+
+{% block content %}
+
+{% for item in product_list %}
+    <a href = "{% url 'product_detail' item.id %}">
+        <img src = "{{ item.image.url}}" alt = "{ item.name }">
+        <h3>{{ item.name }}</h3>
+        <p>{{ item.price | intcomma }} d</p>
+    </a>
+{% endfor %}
+
+{% endblock %}

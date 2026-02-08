@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện mô phỏng Apple</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Tùy chỉnh thêm để giống ảnh mẫu */
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        
+        /* Banner thông báo trên cùng */
+        .top-banner { background-color: #f5f5f7; font-size: 12px; padding: 12px 0; }
+        
+        /* Navbar tối giản */
+        .navbar { background-color: rgba(251, 251, 253, 0.8); backdrop-filter: blur(20px); font-size: 12px; }
+        .navbar-nav .nav-link { color: #000 !important; opacity: 0.8; }
+        .navbar-nav .nav-link:hover { opacity: 1; }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: #51a2e8; /* Màu nền xanh giống ảnh */
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-content { z-index: 2; max-width: 600px; }
+        .hero-title { font-size: 3rem; font-weight: bold; margin-bottom: 20px; }
+        .btn-apple { border-radius: 50px; padding: 10px 25px; font-weight: 500; }
+        .btn-outline-white { border: 2px solid white; color: white; }
+        .btn-outline-white:hover { background: white; color: #51a2e8; }
+        
+        /* Giả lập ảnh nhân vật */
+        .hero-image {
+            position: absolute;
+            bottom: 0;
+            max-width: 800px;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        <div class="container d-flex justify-content-center align-items-center gap-3">
+            <span>Chọn quốc gia hoặc khu vực khác để xem nội dung dành riêng cho vị trí của bạn.</span>
+            <select class="form-select form-select-sm w-auto">
+                <option>Việt Nam</option>
+                <option>United States</option>
+            </select>
+            <button class="btn btn-dark btn-sm rounded-pill px-3">Tiếp Tục</button>
+            <button class="btn-close" style="font-size: 10px;"></button>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <svg width="16" height="20" viewBox="0 0 17 20"><path d="M15.073 10.536c.023 2.76 2.42 3.692 2.448 3.704-.023.07-.384 1.305-1.258 2.568-.755 1.094-1.54 2.181-2.767 2.203-1.205.023-1.593-.71-2.97-.71-1.378 0-1.808.687-2.948.733-1.185.045-2.083-1.184-2.843-2.271-1.554-2.223-2.74-6.273-1.144-9.03.794-1.368 2.21-2.235 3.743-2.257 1.163-.023 2.26.78 2.97.78.71 0 2.023-.974 3.398-.834.577.024 2.198.232 3.24 1.745-.084.052-1.936 1.12-1.914 3.37zM12.33 2.658c.617-.741 1.034-1.77 0.92-2.798-.887.035-1.96 0.589-2.596 1.33-.57.652-1.07 1.701-.937 2.707.989.076 2.006-.51 2.613-1.239z"></path></svg>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#appleNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="appleNav">
+                <ul class="navbar-nav mx-auto"> <li class="nav-item"><a class="nav-link" href="#">Store</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Mac</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">iPad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">iPhone</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Watch</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Vision</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">AirPods</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <svg width="15" height="15" viewBox="0 0 15 15"><path d="M14.78 13.72l-3.67-3.67a6 6 0 1 0-1.06 1.06l3.67 3.67a.75.75 0 1 0 1.06-1.06zM6 10.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"></path></svg>
+                    <svg width="15" height="15" viewBox="0 0 17 17"><path d="M11.5 5.5v-1a3 3 0 0 0-6 0v1h-1v9a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-9h-1zm-5-1a2 2 0 0 1 4 0v1h-4v-1zm5 10a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-8h6v8z"></path></svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">SUPER HALFTIME</h1>
+            <p class="lead mb-4">Get ready for Bad Bunny with exclusive playlists, interviews, and more.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-light btn-apple">Stream now</a>
+                <a href="#" class="btn btn-outline-white btn-apple">Watch the trailer</a>
+            </div>
+        </div>
+        <img src="https://via.placeholder.com/800x600" alt="Artist" class="hero-image">
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
